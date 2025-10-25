@@ -6,6 +6,8 @@ T113-S3, but with 256MB of RAM in-package. Although generally software-agnostic,
 this repo is designed to be used with [Nerves](https://nerves-project.org) and
 [nerves_system_trellis](https://github.com/protolux-electronics/nerves_system_trellis).
 
+![A screenshot of the PCB 3D rendering](assets/board_rendering.png)
+
 > [!NOTE]
 > This hardware design has been extracted out of several proven designs that I
 > have previously ordered and tested. While the schematic should be sufficient
