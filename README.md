@@ -90,7 +90,9 @@ project, I suggest making the following changes to the routing:
   of about 50MHz in this configuration. Trace length tuning has been used on
   some of the traces to meet this requirement (don't stress too much though -
   50MHz is pretty forgiving)
-- Place GND vias close to all vias for high speed signals
+- Add stitching vias. Currently, the GND planes are not very well connected, as
+  I did not place stitching vias. Via on traces for high speed signals should
+  have a nearby GND via, and empty space could be filled with a grid via pattern
 
 ## License
 
