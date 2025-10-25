@@ -15,6 +15,10 @@ this repo is designed to be used with [Nerves](https://nerves-project.org) and
 > available in this repo has not been tested. You will almost certainly need to
 > change it for your application. See the suggestions below.
 
+Want to view the schematic and layout in your browser? Paste this repo's URL
+into [KiCanvas](https://kicanvas.org/) by
+[@theacodes](https://github.com/theacodes).
+
 ## Features
 
 - Allwinner T113-S4 processor
@@ -64,8 +68,8 @@ calculated for the JLC04161H-7628 stackup from JLCPCB, using the
 Different manufacturers or stackups may require different settings - please
 double check before ordering.
 
-Finally, components are only populated on a single side to reduce assembly
-complexity and cost.
+Finally, this design only populates components on the top side to reduce
+assembly complexity and cost.
 
 ### Suggestions
 
@@ -137,8 +141,8 @@ projects that are based off of this design:
 
 | Name                                                                        | Author                           | Description                                                                                                                           |
 | --------------------------------------------------------------------------- | -------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------- |
-| [Trellis Dev Kit](https://github.com/protolux-electronics/trellis_hardware) | Protolux Electronics/Gus Workman | The Trellis Dev Kit is the original, Raspberry Pi-form factor T113 device as previewed at ElixirConf EU 2025.                         |
 | [Wisteria](https://github.com/protolux-electronics/wisteria_hardware)       | Protolux Electronics/Gus Workman | Wisteria is the hardware for the 2025 Goatmire e-ink name badge. Read more about it [here](https://protolux.io/projects/goatmire2025) |
+| [Trellis Dev Kit](https://github.com/protolux-electronics/trellis_hardware) | Protolux Electronics/Gus Workman | WIP! Check back soon :)                                                                                                               |
 | [Nerves Getting Started Hardware Kit]()                                     | Protolux Electronics/Gus Workman | WIP! Check back soon :)                                                                                                               |
 | Your board here                                                             | You                              | Share your design - open a PR!                                                                                                        |
 
