@@ -151,7 +151,7 @@ projects that are based off of this design:
 ## Designed by Protolux Electronics
 
 Need help with your next embedded project? Interested in a customized T113-based
-Nerves board? [Protolux Electronics](https://protolux.io) is a Luxembourg-based
-consultancy which provides hardware and embedded software design services, as
-well as manufacturing support. We specialize in embedded solutions using Nerves
-and Elixir. Check us out at [https://protolux.io](https://protolux.io)
+Nerves board? We're Protolux Electronics, a Luxembourg-based consultancy that
+provides hardware and embedded software design services, as well as
+manufacturing support. We specialize in embedded solutions using Nerves and
+Elixir. Check us out at [https://protolux.io](https://protolux.io)
